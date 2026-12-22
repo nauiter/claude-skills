@@ -50,3 +50,5 @@ skills/
 [MIT](LICENSE), except `observador-de-skills`, which is adapted from [task-observer](https://github.com/rebelytics/one-skill-to-rule-them-all) by Eoghan Henn and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 © Nauiter Master
+
+*Sic Mundus Creatus Est*
