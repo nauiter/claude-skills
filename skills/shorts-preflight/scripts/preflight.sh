@@ -17,6 +17,11 @@ mkdir "$out"
 value() { ffprobe -v error "$@" -of default=nw=1:nk=1 "$video" | head -n 1; }
 width=$(value -select_streams v:0 -show_entries stream=width)
 height=$(value -select_streams v:0 -show_entries stream=height)
+# Phones often store vertical video as landscape plus a rotation flag. Players and ffmpeg apply it.
+rotation=$(value -select_streams v:0 -show_entries stream_side_data=rotation)
+case "${rotation#-}" in
+  90|270) read -r width height <<<"$height $width" ;;
+esac
 fps=$(value -select_streams v:0 -show_entries stream=avg_frame_rate)
 length=$(value -show_entries format=duration)
 audio=$(value -select_streams a:0 -show_entries stream=codec_name || true)
