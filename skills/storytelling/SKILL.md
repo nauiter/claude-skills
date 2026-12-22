@@ -1,44 +1,44 @@
 ---
-name: "storytelling"
-description: "Usar quando a entrega precisar de narrativa: roteiro, clipe, letra, título, miniatura, descrição ou peça de um universo de marca."
+name: storytelling
+description: "Use when a piece needs narrative: script, music video, lyrics, title, thumbnail, description or any piece set in a brand universe."
 ---
 
 # Storytelling
 
-Antes de escrever, perguntar: qual é o gancho, o que fica em suspenso e o que muda do início ao fim.
+Before writing, ask: what is the hook, what stays unresolved, and what changes from start to end.
 
-## 1. Gancho e loop aberto
-Loop aberto é uma pergunta plantada no começo e paga depois.
-- O gancho tem 3 tarefas: parar o scroll, mostrar relevância e criar tensão. Uma frase só.
-- Abrir o loop cedo, segurar a resposta e fechar no clímax. No máximo 2 loops abertos ao mesmo tempo.
-- Em peça longa, novo gancho a cada 2 a 3 minutos. Em vídeo curto, um gancho e um prenúncio bastam.
-- O que se promete, se entrega. Depois do pagamento, encerrar sem enrolar.
-- Título e miniatura: o gancho é a primeira palavra e o contraste da imagem.
-- Descrição: gancho, tema e termo principal nos primeiros 150 caracteres.
+## 1. Hook and open loop
+An open loop is a question planted at the start and answered later.
+- The hook has three jobs: stop the scroll, show relevance and create tension. One sentence only.
+- Open the loop early, hold the answer and close it at the climax. Two open loops at a time at most.
+- In a long piece, add a new hook every 2 to 3 minutes. In a short video, one hook and one foreshadowing are enough.
+- Deliver what you promise. After the payoff, end without padding.
+- Title and thumbnail: the hook is the first word and the contrast of the image.
+- Description: hook, theme and main keyword in the first 150 characters.
 
-## 2. Mostrar em vez de dizer
-Câmera, cor, movimento e som carregam a emoção. O texto preenche só o que a imagem não consegue.
-- Composição: a posição no quadro sinaliza poder, isolamento ou conexão.
-- Luz e cor: uma mudança de paleta no meio da peça marca a virada.
-- Câmera: aproximação lenta traz intimidade, câmera na mão traz urgência, quadro travado traz calma.
-- Corte: rápido sobe a energia, plano longo deixa respirar.
-- Som: a música avisa o que vem e comprime tempo.
-- Se a emoção está sendo dita, perguntar se dá para mostrar.
+## 2. Show, don't tell
+Camera, color, movement and sound carry the emotion. Text fills in only what the image cannot.
+- Composition: position in the frame signals power, isolation or connection.
+- Light and color: a palette change halfway through marks the turn.
+- Camera: a slow push-in brings intimacy, handheld brings urgency, a locked frame brings calm.
+- Editing: fast cuts raise energy, long takes let it breathe.
+- Sound: music announces what is coming and compresses time.
+- If an emotion is being stated, ask whether it could be shown.
 
-## 3. Arco narrativo
-Âncora (cena concreta), mudança (mas), consequência (portanto) e resolução ou gancho para o próximo bloco.
-- Letra: cada verso tem uma âncora sensorial antes da ideia abstrata. O refrão resume a mudança em uma frase cantável.
-- Story circle de Dan Harmon, resumido: conforto, desejo, situação estranha, adaptação, conquista, preço, volta mudado. Se a peça parecer genérica, conferir primeiro o desejo e o preço.
-- Cada cena nova entra com "mas" ou "portanto", nunca só com "e depois".
+## 3. Narrative arc
+Anchor (a concrete scene), change (but), consequence (therefore) and resolution, or a hook into the next block.
+- Lyrics: each verse has a sensory anchor before the abstract idea. The chorus sums up the change in one singable line.
+- Dan Harmon's story circle, in short: comfort, desire, unfamiliar situation, adaptation, getting it, price, return changed. If the piece feels generic, check the desire and the price first.
+- Each new scene enters with "but" or "therefore", never only with "and then".
 
-## 4. Universo e continuidade
-- Separar o que é cânone (não muda) do que é periférico (pode expandir).
-- Cada formato mostra uma camada diferente. Não repetir a mesma frase em dois formatos.
-- Deixar algo que o público leve consigo: uma frase, um visual, um símbolo.
+## 4. Universe and continuity
+- Separate canon (does not change) from the periphery (can expand).
+- Each format shows a different layer. Do not repeat the same line in two formats.
+- Leave the audience something to take away: a line, a visual, a symbol.
 
 ## Checklist
-1. Qual é o gancho e em que segundo ou caractere ele aparece?
-2. Que loop foi aberto e onde ele fecha?
-3. Alguma emoção dita poderia ser mostrada?
-4. Existe âncora concreta antes da ideia abstrata?
-5. Em um universo maior, a peça soma uma camada nova?
+1. What is the hook, and at which second or character does it appear?
+2. Which loop was opened, and where does it close?
+3. Could any stated emotion be shown instead?
+4. Is there a concrete anchor before the abstract idea?
+5. In a larger universe, does this piece add a new layer?

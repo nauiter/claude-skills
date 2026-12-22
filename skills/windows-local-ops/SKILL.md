@@ -1,21 +1,21 @@
 ---
-name: "windows-local-ops"
-description: "Usar para alterar configuração, atalho, script ou serviço no Windows do usuário."
+name: windows-local-ops
+description: "Use to change a setting, shortcut, script or service on the user's Windows computer."
 ---
 
-# Operações locais no Windows
+# Local operations on Windows
 
-1. Ler antes: estado atual do arquivo, processo ou serviço.
-2. Descrever o que muda e por quê. Esperar o sim para alterar sistema, iniciar ou encerrar processo. Nunca tocar no que o usuário não nomeou.
-3. Pasta protegida ou comando bloqueado: não contornar. Entregar um script PowerShell para o usuário rodar.
-4. Script: backup com data antes, pode rodar mais de uma vez sem estragar nada, não apaga, mensagem de erro clara.
-5. JSON: validar com ConvertFrom-Json depois de gravar. Se falhar, restaurar o backup.
-6. Testar o efeito real: processo rodando, atalho disparando, app relendo a configuração. Arquivo gravado não prova funcionamento.
-7. Download grande (instalador, modelo, repositório): confirmar antes.
-8. Falha: mostrar o erro real e parar. Sem teste, dizer "não verifiquei".
-9. Atalho global no AutoHotkey pode travar funções nativas (F2 deixa de renomear no Explorador e de editar célula no Excel). Limitar por janela, ex.: `#HotIf WinActive("ahk_exe chrome.exe")`, avisar o efeito colateral e testar dentro e fora da janela.
+1. Read first: the current state of the file, process or service.
+2. Describe what changes and why. Wait for a yes before changing the system or starting or ending a process. Never touch what the user did not name.
+3. Protected folder or blocked command: do not work around it. Hand over a PowerShell script for the user to run.
+4. Script: dated backup first, safe to run more than once, deletes nothing, clear error message.
+5. JSON: validate with ConvertFrom-Json after writing. If it fails, restore the backup.
+6. Test the real effect: process running, shortcut firing, app reading the new setting. A saved file does not prove that it works.
+7. Large download (installer, model, repository): confirm first.
+8. Failure: show the real error and stop. Without a test, say "not verified".
+9. A global AutoHotkey shortcut can break native functions (F2 stops renaming in Explorer and editing cells in Excel). Limit it to a window, for example `#HotIf WinActive("ahk_exe chrome.exe")`, warn about the side effect and test inside and outside that window.
 
-## Modelo de script com backup e reversão
+## Script template with backup and rollback
 ```powershell
 param([Parameter(Mandatory)][string]$Path)
 $ErrorActionPreference = 'Stop'
@@ -26,15 +26,15 @@ Copy-Item -LiteralPath $Path -Destination $backup
 try {
     $cfg = Get-Content -LiteralPath $Path -Raw -Encoding UTF8 | ConvertFrom-Json
 
-    # Alterar $cfg aqui
+    # Change $cfg here
 
     $json = $cfg | ConvertTo-Json -Depth 20
     [IO.File]::WriteAllText((Resolve-Path -LiteralPath $Path).ProviderPath, $json, (New-Object Text.UTF8Encoding $false))
     Get-Content -LiteralPath $Path -Raw -Encoding UTF8 | ConvertFrom-Json | Out-Null
-    Write-Host "Feito. Backup: $backup"
+    Write-Host "Done. Backup: $backup"
 } catch {
     Copy-Item -LiteralPath $backup -Destination $Path -Force
-    Write-Host "Erro: $($_.Exception.Message). Arquivo original restaurado."
+    Write-Host "Error: $($_.Exception.Message). Original file restored."
     exit 1
 }
 ```
